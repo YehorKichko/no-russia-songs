@@ -1,0 +1,8 @@
+{
+  "name": "No Russia Songs",
+  "description": "Automatically skips Russian artists and Russian-language songs: checks lyrics, artist bio, country (MusicBrainz, Wikidata), listener cities and label. Автоматично пропускає російських виконавців і пісні російською.",
+  "preview": "preview.png",
+  "main": "norussiasongs.js",
+  "readme": "README.md",
+  "tags": ["skip", "blocklist", "ukraine", "filter"]
+}
